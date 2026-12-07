@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "yeokgok-pages-api",
+  "main": "gateway.js",
+  "compatibility_date": "2026-12-07",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGINS": "https://YOUR-GITHUB-USERNAME.github.io"
+  }
+}

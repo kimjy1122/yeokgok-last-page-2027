@@ -1,0 +1,1 @@
+{"name":"yeokgok-pages-api","private":true,"type":"module","scripts":{"deploy":"npx wrangler deploy"}}

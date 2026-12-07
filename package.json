@@ -1,0 +1,13 @@
+{
+  "name":"yeokgok-last-page-2027",
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "test":"node --test tests/*.test.mjs",
+    "dev":"node scripts/preview.mjs --fixtures",
+    "preview":"node scripts/preview.mjs",
+    "build":"node scripts/build-pages.mjs",
+    "configure":"node scripts/configure.mjs"
+  },
+  "engines":{"node":">=24"}
+}
